@@ -4,7 +4,7 @@
 	import { EnablePixiExtension } from 'components-pixi';
 	import { EnableHotkey } from 'components-shared';
 	import { MainContainer } from 'components-layout';
-	import { App, Text, REM } from 'pixi-svelte';
+	import { App, Sprite } from 'pixi-svelte';
 	import { stateModal } from 'state-shared';
 
 	import { UI, UiGameName } from 'components-ui-pixi';
@@ -67,23 +67,16 @@
 		</MainContainer>
 
 		<UI>
-			{#snippet gameName()}
-				<UiGameName name="LINES GAME" />
-			{/snippet}
 			{#snippet logo()}
-				<Text
-					anchor={{ x: 1, y: 0 }}
-					text="ADD YOUR LOGO"
-					style={{
-						fontFamily: 'proxima-nova',
-						fontSize: REM * 1.5,
-						fontWeight: '600',
-						lineHeight: REM * 2,
-						fill: 0xffffff,
-					}}
-				/>
+				<Sprite anchor={{ x: 1, y: 0 }} key="logo.png" width={70} height={70} />
 			{/snippet}
+
+			{#snippet gameName()}
+				<UiGameName name="CASTLE CLASH" />
+			{/snippet}
+			
 		</UI>
+		
 		<Win />
 		<FreeSpinIntro />
 		{#if ['desktop', 'landscape'].includes(context.stateLayoutDerived.layoutType())}
@@ -92,7 +85,7 @@
 		<FreeSpinOutro />
 		<Transition />
 
-		<I18nTest />
+		<!-- <I18nTest /> -->
 	{/if}
 </App>
 

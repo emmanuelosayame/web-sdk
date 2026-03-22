@@ -22,11 +22,11 @@
 </script>
 
 <UIComponent>
-	{#snippet gameName()}
-		{@render props.gameName()}
-	{/snippet}
-
 	{#snippet logo()}
 		{@render props.logo()}
+	{/snippet}
+
+	{#snippet gameName()}
+		{@render props.gameName()}
 	{/snippet}
 </UIComponent>

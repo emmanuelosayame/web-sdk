@@ -1,0 +1,10 @@
+<svg width="1600" height="1600" viewBox="0 0 1600 1600" xmlns="http://www.w3.org/2000/svg">
+  <rect x="400" y="600" width="800" height="600" fill="#6d6d6d" />
+  <rect x="300" y="400" width="200" height="800" fill="#4a4a4a" />
+  <rect x="1100" y="400" width="200" height="800" fill="#4a4a4a" />
+  <rect x="300" y="350" width="50" height="50" fill="#333" />
+  <rect x="400" y="350" width="50" height="50" fill="#333" />
+  <rect x="1100" y="350" width="50" height="50" fill="#333" />
+  <rect x="1200" y="350" width="50" height="50" fill="#333" />
+  <path d="M700 1200 Q800 1000 900 1200 L900 1200 L700 1200 Z" fill="#000" />
+</svg>
